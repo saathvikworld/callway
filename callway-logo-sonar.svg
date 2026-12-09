@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sonarGrad" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF375F"/>
+      <stop offset="55%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#FF9F0A"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#sonarGrad)"/>
+  <!-- 300m Geofence Sonar Rings -->
+  <circle cx="64" cy="64" r="44" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="31" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="4"/>
+  <!-- Center White Circle + Phone Handset -->
+  <circle cx="64" cy="64" r="20" fill="#FFFFFF"/>
+  <path d="M56.2 54.5C57 53.7 58.2 53.7 59 54.5L61.7 57.2C62.4 57.9 62.5 59 61.9 59.8L60.6 61.4C61.9 63.8 63.7 65.6 66.1 66.9L67.7 65.6C68.5 65 69.6 65.1 70.3 65.8L73 68.5C73.8 69.3 73.8 70.5 73 71.3L71.4 72.9C70.1 74.2 68.1 74.7 66.4 74C60.1 71.6 55.7 67.2 53.3 60.9C52.6 59.2 53.1 57.2 54.4 55.9L56.2 54.5Z" fill="#FF375F"/>
+  <!-- Stop Beacon Dot -->
+  <circle cx="95" cy="33" r="6" fill="#FFFFFF"/>
+</svg>

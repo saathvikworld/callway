@@ -1,0 +1,17 @@
+{
+  "name": "CallWay",
+  "short_name": "CallWay",
+  "description": "Never Miss a Task. Never Miss a Stop.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbfbfd",
+  "theme_color": "#142B4F",
+  "icons": [
+    {
+      "src": "assets/callway-logo-callway.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
